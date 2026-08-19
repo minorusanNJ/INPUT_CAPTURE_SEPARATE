@@ -7,7 +7,9 @@
 C_SRCS += \
 ../Src/clk.c \
 ../Src/gpio.c \
+../Src/inp_cap.c \
 ../Src/main.c \
+../Src/out_comp.c \
 ../Src/syscalls.c \
 ../Src/sysmem.c \
 ../Src/uart.c 
@@ -15,7 +17,9 @@ C_SRCS += \
 OBJS += \
 ./Src/clk.o \
 ./Src/gpio.o \
+./Src/inp_cap.o \
 ./Src/main.o \
+./Src/out_comp.o \
 ./Src/syscalls.o \
 ./Src/sysmem.o \
 ./Src/uart.o 
@@ -23,7 +27,9 @@ OBJS += \
 C_DEPS += \
 ./Src/clk.d \
 ./Src/gpio.d \
+./Src/inp_cap.d \
 ./Src/main.d \
+./Src/out_comp.d \
 ./Src/syscalls.d \
 ./Src/sysmem.d \
 ./Src/uart.d 
@@ -36,7 +42,7 @@ Src/%.o Src/%.su Src/%.cyclo: ../Src/%.c Src/subdir.mk
 clean: clean-Src
 
 clean-Src:
-	-$(RM) ./Src/clk.cyclo ./Src/clk.d ./Src/clk.o ./Src/clk.su ./Src/gpio.cyclo ./Src/gpio.d ./Src/gpio.o ./Src/gpio.su ./Src/main.cyclo ./Src/main.d ./Src/main.o ./Src/main.su ./Src/syscalls.cyclo ./Src/syscalls.d ./Src/syscalls.o ./Src/syscalls.su ./Src/sysmem.cyclo ./Src/sysmem.d ./Src/sysmem.o ./Src/sysmem.su ./Src/uart.cyclo ./Src/uart.d ./Src/uart.o ./Src/uart.su
+	-$(RM) ./Src/clk.cyclo ./Src/clk.d ./Src/clk.o ./Src/clk.su ./Src/gpio.cyclo ./Src/gpio.d ./Src/gpio.o ./Src/gpio.su ./Src/inp_cap.cyclo ./Src/inp_cap.d ./Src/inp_cap.o ./Src/inp_cap.su ./Src/main.cyclo ./Src/main.d ./Src/main.o ./Src/main.su ./Src/out_comp.cyclo ./Src/out_comp.d ./Src/out_comp.o ./Src/out_comp.su ./Src/syscalls.cyclo ./Src/syscalls.d ./Src/syscalls.o ./Src/syscalls.su ./Src/sysmem.cyclo ./Src/sysmem.d ./Src/sysmem.o ./Src/sysmem.su ./Src/uart.cyclo ./Src/uart.d ./Src/uart.o ./Src/uart.su
 
 .PHONY: clean-Src
 

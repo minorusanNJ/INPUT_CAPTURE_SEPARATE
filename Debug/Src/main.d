@@ -1,4 +1,4 @@
-Src/main.o: ../Src/main.c \
+Src/main.o: ../Src/main.c ../Inc/out_comp.h \
  C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h \
  C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f411xe.h \
  C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Include/core_cm4.h \
@@ -7,7 +7,8 @@ Src/main.o: ../Src/main.c \
  C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Include/cmsis_gcc.h \
  C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Include/mpu_armv7.h \
  C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h \
- ../Inc/clk.h ../Inc/gpio.h ../Inc/uart.h
+ ../Inc/clk.h ../Inc/gpio.h ../Inc/uart.h ../Inc/inp_cap.h
+../Inc/out_comp.h:
 C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h:
 C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f411xe.h:
 C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTURE_SEPARATE/chip_headers/CMSIS/Include/core_cm4.h:
@@ -19,3 +20,4 @@ C:/Users/vboxuser/Documents/STM32F4_VER22_NEW/INPUT_CAPTURE_SEPARATE/INPUT_CAPTU
 ../Inc/clk.h:
 ../Inc/gpio.h:
 ../Inc/uart.h:
+../Inc/inp_cap.h:

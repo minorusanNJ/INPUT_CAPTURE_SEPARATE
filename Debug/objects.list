@@ -1,6 +1,8 @@
 "./Src/clk.o"
 "./Src/gpio.o"
+"./Src/inp_cap.o"
 "./Src/main.o"
+"./Src/out_comp.o"
 "./Src/syscalls.o"
 "./Src/sysmem.o"
 "./Src/uart.o"

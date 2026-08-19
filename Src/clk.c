@@ -19,7 +19,4 @@ void clk_4m_init(void)
 					|	CFGR_SW_HSE	);
 	while(!(RCC->CFGR & CFGR_SWS_HSE)){}
 	RCC->CR		&=			CR_HSIOFF;
-
-
-
 }
